@@ -22,16 +22,21 @@ portfolio project by Spyridoula (Pepi) Karelou.
 ## Decisions so far
 
 - Tool: Microsoft Excel (installed on this computer). One `.xlsx` workbook.
-- Data: made up for this project. Not started yet; no existing files.
+- Data: made up for this project.
 - Repository (public): https://github.com/Pepi-Karelou/hr-analytics-dashboard
+- Organisation: the fictional Grey Eagle University, 180 staff at the end of 2025, in four
+  academic and three professional departments.
+- Data: made by `generate_data.py` (`uv run generate_data.py`), which writes
+  `data/employees.csv` and creates `hr-dashboard.xlsx` only if it does not exist.
+- Period: 3 full years, 2023–2025.
+- First feature: headcount.
+- Method: formulas and pivot tables, no Power Query.
 
 ## Still to decide (ask the owner)
 
-- The fictional company: sector, size, departments, time period covered.
-- Which metrics come first. Candidates from the course: headcount, attrition, attendance,
+- Which metrics follow headcount. Candidates from the course: attrition, attendance,
   compensation trends.
 - Layout and colours of the dashboard.
-- Whether to use only formulas and pivot tables, or also Power Query.
 
 ## Rules for a public repository
 
@@ -55,6 +60,9 @@ portfolio project by Spyridoula (Pepi) Karelou.
 ## Progress
 
 - [ ] Agree the open decisions above
-- [ ] Generate the fictional data
+- [x] Generate the fictional data
 - [ ] Build the dashboard features, one at a time
+  - Headcount: built (`Dashboard` and `Pivot check` sheets). The owner paused here and will ask
+    for the explanation next time. Explain it again then, and do not start another feature
+    until they confirm they understand.
 - [ ] Write the README with a screenshot
