@@ -10,6 +10,10 @@ organisation.
 
 - Headcount: totals for a selected year, by department and staff mix, with a year-end trend
   and a pivot table check.
+- Attrition: total and voluntary rates for a selected year, by department, leavers by reason,
+  a yearly trend and a pivot table check.
+- Leave and absence: absence and sickness absence rates, sick days per person and holiday used,
+  by department and year, with a pivot table check.
 
 ## Files
 

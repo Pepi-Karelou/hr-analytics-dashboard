@@ -18,6 +18,7 @@ from pathlib import Path
 
 from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font
+from openpyxl.utils import get_column_letter
 from openpyxl.worksheet.table import Table, TableStyleInfo
 
 SEED = 2025
@@ -57,6 +58,16 @@ COLUMNS = [
     "Working Pattern", "Gender", "Date of Birth", "Hire Date", "Leaving Date",
     "Leaving Reason", "Annual Salary (FTE)",
 ]
+
+BASE_COLUMNS = list(COLUMNS)
+
+# Leave columns, in days, for each year of the period
+YEARS = (2023, 2024, 2025)
+LEAVE_MEASURES = ("Leave Entitlement", "Leave Taken", "Sick Days", "Other Leave")
+COLUMNS += [f"{measure} {year}" for year in YEARS for measure in LEAVE_MEASURES]
+
+# Yearly holiday allowance (part-time assumes three days a week)
+ALLOWANCE = {"Full-time": 25, "Part-time": 15}
 
 rng = random.Random(SEED)
 
@@ -142,12 +153,68 @@ def build_people():
     return people
 
 
+def months_employed(person, year):
+    """Count the months in which the person was employed on the 15th."""
+    left = person["Leaving Date"]
+    return sum(
+        person["Hire Date"] <= date(year, month, 15)
+        and (left is None or left >= date(year, month, 15))
+        for month in range(1, 13)
+    )
+
+
+def add_leave(people):
+    # A separate generator, so adding leave does not change the other data
+    leave_rng = random.Random(SEED + 1)
+    for person in people:
+        for year in YEARS:
+            months = months_employed(person, year)
+            if months == 0:
+                values = [None] * len(LEAVE_MEASURES)
+            else:
+                share = months / 12
+                entitled = round(ALLOWANCE[person["Working Pattern"]] * share)
+                taken = round(entitled * leave_rng.uniform(0.70, 1.00))
+                sick = leave_rng.choices(
+                    (0, 1, 2, 3, 4, 5, 7, 10, 15, 30),
+                    weights=(25, 15, 18, 13, 9, 8, 5, 4, 2, 1))[0]
+                other = leave_rng.choices(
+                    (0, 1, 2, 3, 5), weights=(65, 15, 10, 6, 4))[0]
+                values = [entitled, taken, round(sick * share),
+                          round(other * share)]
+            for measure, value in zip(LEAVE_MEASURES, values):
+                person[f"{measure} {year}"] = value
+
+
 def write_csv(people):
     CSV_PATH.parent.mkdir(exist_ok=True)
     with CSV_PATH.open("w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(handle, fieldnames=COLUMNS)
         writer.writeheader()
-        writer.writerows(people)
+        for person in people:
+            # Dates are written as day/month/year
+            writer.writerow({
+                column: value.strftime("%d/%m/%Y") if isinstance(value, date)
+                else value
+                for column, value in person.items()
+            })
+
+
+LEAVE_NOTES = (
+    "Leave Allowed: holiday days for the year (25 full-time, 15 part-time, pro-rata by months).",
+    "Taken / Sick: annual leave days taken, then sick days. Blank means not employed that year.",
+)
+
+
+def sheet_row(person):
+    """One Employees row, with leave shown as two columns for each year."""
+    row = {column: person[column] for column in BASE_COLUMNS}
+    for year in YEARS:
+        taken = person[f"Leave Taken {year}"]
+        row[f"Leave Allowed {year}"] = person[f"Leave Entitlement {year}"]
+        row[f"Taken / Sick {year}"] = (
+            None if taken is None else f"{taken} / {person[f'Sick Days {year}']}")
+    return row
 
 
 def write_workbook(people):
@@ -162,27 +229,33 @@ def write_workbook(people):
         "Employees sheet: one row per person, including people who have left.",
         "A blank Leaving Date means the person was still employed on 31 December 2025.",
         "Annual Salary (FTE): full-time equivalent salary in euros.",
+        *LEAVE_NOTES,
     ):
         about.append([line])
     about["A1"].font = Font(bold=True, size=14)
     about.column_dimensions["A"].width = 90
 
     sheet = book.create_sheet("Employees")
-    sheet.append(COLUMNS)
-    for person in people:
-        sheet.append([person[column] for column in COLUMNS])
+    rows = [sheet_row(person) for person in people]
+    headings = list(rows[0])
+    sheet.append(headings)
+    for row in rows:
+        sheet.append(list(row.values()))
 
     widths = [14, 32, 14, 21, 15, 18, 12, 15, 13, 15, 18, 21]
+    widths += [21] * (len(headings) - len(widths))
     for index, width in enumerate(widths):
-        letter = chr(ord("A") + index)
+        letter = get_column_letter(index + 1)
         sheet.column_dimensions[letter].width = width
     for row in sheet.iter_rows(min_row=2):
         for cell in row[7:10]:
             cell.number_format = "dd/mm/yyyy"
             cell.alignment = Alignment(horizontal="right")
         row[11].number_format = "#,##0"
+        for cell in row[12:]:
+            cell.alignment = Alignment(horizontal="right")
 
-    table = Table(displayName="Employees", ref=f"A1:L{len(people) + 1}")
+    table = Table(displayName="Employees", ref=f"A1:{get_column_letter(len(headings))}{len(people) + 1}")
     table.tableStyleInfo = TableStyleInfo(name="TableStyleMedium2",
                                           showRowStripes=True)
     sheet.add_table(table)
@@ -192,6 +265,7 @@ def write_workbook(people):
 
 def main():
     people = build_people()
+    add_leave(people)
     write_csv(people)
     print(f"{len(people)} rows written to {CSV_PATH.name}")
     for year in (2022, 2023, 2024, 2025):

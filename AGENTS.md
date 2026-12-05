@@ -31,6 +31,9 @@ portfolio project by Spyridoula (Pepi) Karelou.
 - Period: 3 full years, 2023–2025.
 - First feature: headcount.
 - Method: formulas and pivot tables, no Power Query.
+- Leave data: `Employees` columns M to R hold, for each of 2023–2025, `Leave Allowed` and a
+  text column `Taken / Sick` (owner's choice of layout). `data/employees.csv` keeps the
+  separate numbers, including other leave. Rules are in `generate_data.py`.
 
 ## Still to decide (ask the owner)
 
@@ -62,7 +65,13 @@ portfolio project by Spyridoula (Pepi) Karelou.
 - [ ] Agree the open decisions above
 - [x] Generate the fictional data
 - [ ] Build the dashboard features, one at a time
-  - Headcount: built (`Dashboard` and `Pivot check` sheets). The owner paused here and will ask
-    for the explanation next time. Explain it again then, and do not start another feature
-    until they confirm they understand.
+  - Headcount: built (`Dashboard` and `Pivot check` sheets), explained, and the owner has
+    confirmed they understand it.
+  - Attrition: built (`Attrition` sheet with its own year selector; total and voluntary rates;
+    second pivot on `Pivot check`). Explained, and the owner has confirmed they understand it.
+  - Leave and absence: built (`Leave` sheet; `Leave data` sheet feeds it; third pivot on
+    `Pivot check`). Absence = sick + other leave, divided by days available (weekdays minus
+    public holidays and allowance; assumptions in cells on `Leave`). `Leave data` leave numbers
+    are pasted from the CSV, so editing `Employees` does not change them. Explained, and the
+    owner has confirmed they understand it. Next: agree what follows.
 - [ ] Write the README with a screenshot
