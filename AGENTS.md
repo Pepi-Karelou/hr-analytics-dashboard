@@ -39,7 +39,10 @@ portfolio project by Spyridoula (Pepi) Karelou.
 
 - Which metrics follow headcount. Candidates from the course: attrition, attendance,
   compensation trends.
-- Layout and colours of the dashboard.
+
+Decided on 7 December 2026: navy (`#1F3864`) and teal (`#17A398`), keeping the existing
+positions with one shared style on `Dashboard`, `Attrition` and `Leave`. Applied to the
+workbook.
 
 ## Rules for a public repository
 
@@ -73,5 +76,21 @@ portfolio project by Spyridoula (Pepi) Karelou.
     `Pivot check`). Absence = sick + other leave, divided by days available (weekdays minus
     public holidays and allowance; assumptions in cells on `Leave`). `Leave data` leave numbers
     are pasted from the CSV, so editing `Employees` does not change them. Explained, and the
-    owner has confirmed they understand it. Next: agree what follows.
-- [ ] Write the README with a screenshot
+    owner has confirmed they understand it.
+- [x] Write the README with a screenshot (screenshots in `images/`; retake them if the sheets
+  change).
+
+## Where to continue
+
+Stopped on 7 December 2026. The three feature sheets share one style, and the README with
+screenshots is written. Both are committed and pushed to the `headcount` branch. Not yet merged
+into `main`.
+
+Next, ask the owner which to do. Suggested order:
+
+1. Pull request to merge `headcount` into `main` (explain what it is as you go).
+2. Optional: compensation, as a one-year snapshot (there is one salary per person, no history).
+
+Before each commit, check the workbook for private metadata: Excel adds the local folder path
+(`absPath` in `xl/workbook.xml`) and the Windows user's name (`lastModifiedBy` in
+`docProps/core.xml`). Remove the path and set the name to "Pepi Karelou".
