@@ -112,7 +112,7 @@ function showYearChart(pairs) {
 // The starting point for a page: load the data, fill the year selector and draw.
 // Each page passes in two of its own functions:
 //   drawOnce  - for parts that show every year
-//   drawYear  - for parts that change with the selected year
+//   drawYear  - for parts that change with the selected year (leave out if there are none)
 // If something goes wrong, it says so on the page instead of showing blanks.
 async function startPage(drawOnce, drawYear) {
   try {
@@ -120,12 +120,14 @@ async function startPage(drawOnce, drawYear) {
     if (!response.ok) throw new Error("data file not found");
     const employees = readCsv(await response.text());
 
+    drawOnce(employees);
+    if (!drawYear) return; // this page has no year selector
+
     const selector = document.getElementById("year");
     selector.innerHTML = YEARS.map(year => `<option>${year}</option>`).join("");
     selector.value = YEARS[YEARS.length - 1]; // begin with the latest year
     selector.addEventListener("change", () => drawYear(employees, Number(selector.value)));
 
-    drawOnce(employees);
     drawYear(employees, Number(selector.value));
   } catch (error) {
     const box = document.getElementById("error");
