@@ -22,16 +22,27 @@ portfolio project by Spyridoula (Pepi) Karelou.
 ## Decisions so far
 
 - Tool: Microsoft Excel (installed on this computer). One `.xlsx` workbook.
-- Data: made up for this project. Not started yet; no existing files.
+- Data: made up for this project.
 - Repository (public): https://github.com/Pepi-Karelou/hr-analytics-dashboard
+- Organisation: the fictional Grey Eagle University, 180 staff at the end of 2025, in four
+  academic and three professional departments.
+- Data: made by `generate_data.py` (`uv run generate_data.py`), which writes
+  `data/employees.csv` and creates `hr-dashboard.xlsx` only if it does not exist.
+- Period: 3 full years, 2023–2025.
+- First feature: headcount.
+- Method: formulas and pivot tables, no Power Query.
+- Leave data: `Employees` columns M to R hold, for each of 2023–2025, `Leave Allowed` and a
+  text column `Taken / Sick` (owner's choice of layout). `data/employees.csv` keeps the
+  separate numbers, including other leave. Rules are in `generate_data.py`.
 
 ## Still to decide (ask the owner)
 
-- The fictional company: sector, size, departments, time period covered.
-- Which metrics come first. Candidates from the course: headcount, attrition, attendance,
+- Which metrics follow headcount. Candidates from the course: attrition, attendance,
   compensation trends.
-- Layout and colours of the dashboard.
-- Whether to use only formulas and pivot tables, or also Power Query.
+
+Decided on 7 December 2026: navy (`#1F3864`) and teal (`#17A398`), keeping the existing
+positions with one shared style on `Dashboard`, `Attrition` and `Leave`. Applied to the
+workbook.
 
 ## Rules for a public repository
 
@@ -55,6 +66,31 @@ portfolio project by Spyridoula (Pepi) Karelou.
 ## Progress
 
 - [ ] Agree the open decisions above
-- [ ] Generate the fictional data
+- [x] Generate the fictional data
 - [ ] Build the dashboard features, one at a time
-- [ ] Write the README with a screenshot
+  - Headcount: built (`Dashboard` and `Pivot check` sheets), explained, and the owner has
+    confirmed they understand it.
+  - Attrition: built (`Attrition` sheet with its own year selector; total and voluntary rates;
+    second pivot on `Pivot check`). Explained, and the owner has confirmed they understand it.
+  - Leave and absence: built (`Leave` sheet; `Leave data` sheet feeds it; third pivot on
+    `Pivot check`). Absence = sick + other leave, divided by days available (weekdays minus
+    public holidays and allowance; assumptions in cells on `Leave`). `Leave data` leave numbers
+    are pasted from the CSV, so editing `Employees` does not change them. Explained, and the
+    owner has confirmed they understand it.
+- [x] Write the README with a screenshot (screenshots in `images/`; retake them if the sheets
+  change).
+
+## Where to continue
+
+Stopped on 7 December 2026. The three feature sheets share one style, and the README with
+screenshots is written. Both are committed and pushed to the `headcount` branch. Not yet merged
+into `main`.
+
+Next, ask the owner which to do. Suggested order:
+
+1. Pull request to merge `headcount` into `main` (explain what it is as you go).
+2. Optional: compensation, as a one-year snapshot (there is one salary per person, no history).
+
+Before each commit, check the workbook for private metadata: Excel adds the local folder path
+(`absPath` in `xl/workbook.xml`) and the Windows user's name (`lastModifiedBy` in
+`docProps/core.xml`). Remove the path and set the name to "Pepi Karelou".

@@ -1,0 +1,229 @@
+Employee ID,Department,Staff Type,Job Level,Contract Type,Working Pattern,Gender,Date of Birth,Hire Date,Leaving Date,Leaving Reason,Annual Salary (FTE),Leave Entitlement 2023,Leave Taken 2023,Sick Days 2023,Other Leave 2023,Leave Entitlement 2024,Leave Taken 2024,Sick Days 2024,Other Leave 2024,Leave Entitlement 2025,Leave Taken 2025,Sick Days 2025,Other Leave 2025
+GEU0001,Science and Engineering,Academic,Associate Professor,Fixed-term,Part-time,Male,20/11/1973,02/01/2008,,,66500,15,11,2,0,15,14,0,0,15,13,2,1
+GEU0002,"HR, Finance and Administration",Professional,Assistant,Permanent,Full-time,Male,01/03/1976,05/01/2008,,,25100,25,22,4,1,25,23,3,0,25,22,0,2
+GEU0003,Arts and Humanities,Academic,Associate Professor,Permanent,Full-time,Female,17/09/1970,16/02/2008,,,64200,25,21,5,1,25,23,0,0,25,25,7,2
+GEU0004,Health and Social Sciences,Academic,Lecturer,Permanent,Full-time,Female,25/06/1969,12/03/2008,,,43800,25,25,2,0,25,20,2,0,25,21,5,1
+GEU0005,Student Services,Professional,Officer,Permanent,Full-time,Female,07/10/1978,14/05/2008,,,34500,25,22,0,1,25,20,2,0,25,22,2,0
+GEU0006,"HR, Finance and Administration",Professional,Director,Fixed-term,Full-time,Male,19/09/1965,15/07/2008,,,72200,25,21,4,0,25,21,7,0,25,21,7,0
+GEU0007,Business School,Academic,Senior Lecturer,Fixed-term,Full-time,Female,31/08/1959,19/07/2008,19/04/2023,Retirement,52700,8,7,0,0,,,,,,,,
+GEU0008,Business School,Academic,Associate Professor,Permanent,Full-time,Male,31/05/1956,21/08/2008,,,70700,25,18,0,1,25,24,0,0,25,21,2,0
+GEU0009,Health and Social Sciences,Academic,Lecturer,Permanent,Full-time,Female,18/12/1962,09/10/2008,27/07/2025,Retirement,40100,25,24,3,0,25,21,7,5,15,13,1,1
+GEU0010,Arts and Humanities,Academic,Senior Lecturer,Permanent,Full-time,Male,03/03/1960,02/11/2008,31/01/2024,Retirement,49500,25,20,4,0,2,2,1,0,,,,
+GEU0011,Science and Engineering,Academic,Lecturer,Permanent,Full-time,Female,26/11/1977,25/11/2008,,,38900,25,20,1,0,25,22,3,0,25,21,2,3
+GEU0012,Arts and Humanities,Academic,Associate Professor,Permanent,Part-time,Female,24/04/1969,02/12/2008,,,70300,15,12,2,0,15,14,5,0,15,15,5,0
+GEU0013,"HR, Finance and Administration",Professional,Officer,Permanent,Full-time,Male,29/12/1973,16/12/2008,,,33100,25,24,0,1,25,23,2,0,25,25,10,2
+GEU0014,Student Services,Professional,Officer,Permanent,Part-time,Male,23/07/1973,29/12/2008,,,37800,15,13,0,0,15,13,0,1,15,12,2,0
+GEU0015,Arts and Humanities,Academic,Senior Lecturer,Permanent,Full-time,Female,28/05/1967,01/02/2009,,,53800,25,18,3,3,25,18,4,0,25,22,4,3
+GEU0016,Library and IT,Professional,Officer,Permanent,Full-time,Male,25/03/1979,24/03/2009,,,33500,25,23,3,0,25,20,3,1,25,25,2,1
+GEU0017,Science and Engineering,Academic,Lecturer,Permanent,Part-time,Male,24/01/1974,04/06/2009,,,40000,15,11,0,0,15,15,5,0,15,11,3,3
+GEU0018,Business School,Academic,Lecturer,Permanent,Part-time,Female,28/05/1980,22/06/2009,27/09/2023,Redundancy,39000,11,10,5,0,,,,,,,,
+GEU0019,Student Services,Professional,Assistant,Permanent,Full-time,Female,16/09/1969,16/08/2009,,,25700,25,21,5,0,25,19,0,0,25,24,0,0
+GEU0020,Business School,Academic,Professor,Permanent,Full-time,Male,16/10/1964,26/09/2009,,,79000,25,20,4,0,25,21,1,0,25,20,0,3
+GEU0021,Arts and Humanities,Academic,Lecturer,Fixed-term,Full-time,Female,20/07/1981,05/11/2009,05/08/2025,Resignation,39600,25,22,5,0,25,21,2,0,15,13,2,0
+GEU0022,Business School,Academic,Associate Professor,Permanent,Part-time,Female,05/07/1960,24/12/2009,30/05/2023,Retirement,65800,6,5,0,1,,,,,,,,
+GEU0023,Health and Social Sciences,Academic,Associate Professor,Permanent,Full-time,Male,08/12/1973,16/02/2010,,,70100,25,18,2,2,25,21,4,0,25,23,5,0
+GEU0024,Science and Engineering,Academic,Lecturer,Permanent,Full-time,Male,03/09/1969,10/04/2010,,,41700,25,21,4,0,25,25,0,2,25,20,2,0
+GEU0025,Arts and Humanities,Academic,Lecturer,Fixed-term,Full-time,Female,19/04/1979,08/05/2010,,,38900,25,18,1,0,25,19,2,1,25,21,2,0
+GEU0026,Business School,Academic,Lecturer,Permanent,Full-time,Male,10/02/1976,11/07/2010,,,39600,25,21,0,1,25,23,5,2,25,19,10,2
+GEU0027,Arts and Humanities,Academic,Senior Lecturer,Permanent,Full-time,Female,21/03/1978,10/08/2010,,,55900,25,22,2,1,25,24,3,5,25,20,0,0
+GEU0028,Science and Engineering,Academic,Associate Professor,Permanent,Full-time,Male,08/09/1969,14/08/2010,,,70600,25,22,2,0,25,23,2,0,25,19,1,0
+GEU0029,Business School,Academic,Lecturer,Fixed-term,Part-time,Female,01/12/1982,26/09/2010,,,39500,15,13,0,0,15,15,0,1,15,14,4,0
+GEU0030,Health and Social Sciences,Academic,Lecturer,Permanent,Full-time,Female,02/07/1970,16/10/2010,,,42200,25,22,2,0,25,24,1,0,25,19,0,0
+GEU0031,Science and Engineering,Academic,Lecturer,Permanent,Full-time,Female,27/03/1974,23/10/2010,,,42600,25,24,4,0,25,18,0,0,25,18,3,0
+GEU0032,Science and Engineering,Academic,Lecturer,Permanent,Full-time,Female,30/11/1980,15/01/2011,,,41700,25,25,1,1,25,22,3,0,25,24,1,0
+GEU0033,Library and IT,Professional,Manager,Permanent,Full-time,Female,26/12/1962,01/02/2011,30/07/2025,Retirement,53300,25,21,15,2,25,23,5,1,15,15,1,2
+GEU0034,Science and Engineering,Academic,Senior Lecturer,Permanent,Full-time,Male,17/01/1980,12/03/2011,09/05/2024,Redundancy,49900,25,20,4,0,8,6,1,0,,,,
+GEU0035,Science and Engineering,Academic,Lecturer,Permanent,Full-time,Female,12/10/1971,18/03/2011,,,44300,25,25,4,0,25,23,1,3,25,22,1,0
+GEU0036,Arts and Humanities,Academic,Lecturer,Permanent,Full-time,Male,06/01/1982,08/06/2011,,,40200,25,23,0,0,25,18,0,0,25,22,3,0
+GEU0037,Science and Engineering,Academic,Lecturer,Permanent,Part-time,Female,21/04/1965,27/09/2011,,,43500,15,13,1,0,15,12,2,0,15,11,2,1
+GEU0038,Science and Engineering,Academic,Senior Lecturer,Permanent,Full-time,Male,25/11/1968,07/10/2011,,,48900,25,25,3,0,25,19,0,0,25,20,2,0
+GEU0039,Business School,Academic,Associate Professor,Permanent,Full-time,Male,22/08/1967,30/10/2011,,,71300,25,20,10,0,25,24,2,1,25,25,2,0
+GEU0040,Health and Social Sciences,Academic,Lecturer,Fixed-term,Full-time,Female,01/01/1975,30/10/2011,,,45900,25,22,4,0,25,22,0,5,25,21,15,1
+GEU0041,Business School,Academic,Associate Professor,Permanent,Part-time,Female,26/12/1970,12/11/2011,,,69400,15,14,7,3,15,12,15,3,15,12,5,0
+GEU0042,Science and Engineering,Academic,Associate Professor,Fixed-term,Full-time,Female,11/04/1961,04/02/2012,14/06/2023,Retirement,67200,10,8,0,0,,,,,,,,
+GEU0043,Arts and Humanities,Academic,Senior Lecturer,Fixed-term,Full-time,Male,19/10/1963,22/02/2012,07/10/2025,End of contract,57200,25,22,2,1,25,22,0,0,19,14,5,2
+GEU0044,Library and IT,Professional,Assistant,Fixed-term,Part-time,Male,25/02/1987,14/03/2012,09/07/2023,End of contract,28100,8,8,2,0,,,,,,,,
+GEU0045,Health and Social Sciences,Academic,Associate Professor,Permanent,Full-time,Not stated,16/11/1963,16/03/2012,,,67900,25,23,3,0,25,20,4,0,25,23,30,0
+GEU0046,Arts and Humanities,Academic,Associate Professor,Permanent,Full-time,Female,27/03/1971,24/04/2012,,,68900,25,19,5,0,25,22,10,0,25,25,2,0
+GEU0047,Health and Social Sciences,Academic,Senior Lecturer,Permanent,Full-time,Female,14/09/1968,20/05/2012,17/08/2023,Resignation,50500,17,13,1,0,,,,,,,,
+GEU0048,Student Services,Professional,Officer,Permanent,Full-time,Male,27/11/1981,29/05/2012,,,34700,25,23,1,0,25,18,3,1,25,19,1,0
+GEU0049,Student Services,Professional,Manager,Permanent,Part-time,Female,22/10/1981,14/06/2012,,,50400,15,12,15,0,15,14,0,0,15,13,2,2
+GEU0050,Science and Engineering,Academic,Senior Lecturer,Permanent,Full-time,Male,07/03/1974,22/06/2012,,,49100,25,24,15,5,25,19,2,0,25,22,0,2
+GEU0051,Arts and Humanities,Academic,Lecturer,Permanent,Full-time,Female,06/08/1968,08/08/2012,,,41200,25,21,7,0,25,18,1,0,25,19,0,0
+GEU0052,"HR, Finance and Administration",Professional,Assistant,Permanent,Part-time,Female,21/01/1983,06/09/2012,,,28200,15,11,15,0,15,14,4,0,15,13,3,0
+GEU0053,Library and IT,Professional,Assistant,Permanent,Part-time,Female,14/04/1984,04/11/2012,,,28100,15,15,0,0,15,14,3,0,15,13,0,1
+GEU0054,Health and Social Sciences,Academic,Lecturer,Permanent,Full-time,Female,23/04/1967,15/11/2012,,,45600,25,18,2,0,25,23,0,0,25,21,1,3
+GEU0055,Arts and Humanities,Academic,Senior Lecturer,Permanent,Full-time,Male,22/07/1982,02/01/2013,,,54700,25,23,5,0,25,19,5,0,25,23,1,1
+GEU0056,Science and Engineering,Academic,Lecturer,Permanent,Full-time,Male,05/07/1978,28/02/2013,,,41100,25,21,5,0,25,19,4,1,25,18,1,2
+GEU0057,Arts and Humanities,Academic,Professor,Permanent,Full-time,Female,15/04/1954,21/05/2013,08/10/2024,Retirement,86000,25,20,5,0,19,14,2,0,,,,
+GEU0058,Student Services,Professional,Assistant,Permanent,Full-time,Female,14/07/1975,21/05/2013,,,27600,25,25,2,0,25,20,2,0,25,18,4,1
+GEU0059,Science and Engineering,Academic,Lecturer,Fixed-term,Full-time,Female,06/02/1978,11/06/2013,07/02/2023,End of contract,42900,2,2,0,0,,,,,,,,
+GEU0060,Science and Engineering,Academic,Lecturer,Permanent,Full-time,Male,17/06/1987,11/08/2013,26/11/2024,Resignation,45900,25,24,5,3,23,21,2,0,,,,
+GEU0061,"HR, Finance and Administration",Professional,Officer,Permanent,Full-time,Female,03/11/1989,10/09/2013,,,35400,25,20,1,3,25,23,0,0,25,19,1,0
+GEU0062,Student Services,Professional,Officer,Fixed-term,Full-time,Male,11/09/1987,19/09/2013,,,38200,25,21,4,0,25,24,1,0,25,19,0,2
+GEU0063,Library and IT,Professional,Manager,Permanent,Full-time,Female,18/03/1969,27/09/2013,,,50300,25,20,0,0,25,21,1,0,25,18,3,0
+GEU0064,Health and Social Sciences,Academic,Lecturer,Permanent,Part-time,Female,01/09/1972,11/10/2013,,,39200,15,11,0,0,15,11,2,0,15,11,1,0
+GEU0065,Arts and Humanities,Academic,Senior Lecturer,Permanent,Full-time,Male,13/06/1963,03/12/2013,,,57900,25,23,3,0,25,18,1,0,25,19,4,5
+GEU0066,Business School,Academic,Senior Lecturer,Permanent,Part-time,Not stated,21/11/1977,18/12/2013,,,57400,15,15,7,1,15,12,1,0,15,12,7,2
+GEU0067,Business School,Academic,Lecturer,Permanent,Full-time,Male,02/04/1986,13/01/2014,09/03/2025,Resignation,43600,25,18,2,0,25,24,1,1,4,3,0,0
+GEU0068,Arts and Humanities,Academic,Professor,Permanent,Part-time,Male,22/02/1961,28/02/2014,,,85000,15,12,0,0,15,12,0,1,15,13,3,1
+GEU0069,Business School,Academic,Professor,Permanent,Full-time,Female,23/11/1964,12/04/2014,,,80800,25,20,2,0,25,21,2,0,25,20,1,0
+GEU0070,Arts and Humanities,Academic,Senior Lecturer,Permanent,Full-time,Male,08/06/1971,01/05/2014,,,53100,25,25,5,0,25,19,10,2,25,21,1,0
+GEU0071,Health and Social Sciences,Academic,Senior Lecturer,Permanent,Full-time,Male,08/08/1976,03/05/2014,01/04/2024,Resignation,57000,25,22,0,0,6,5,0,0,,,,
+GEU0072,Health and Social Sciences,Academic,Lecturer,Permanent,Full-time,Female,04/01/1970,06/07/2014,,,42600,25,21,4,0,25,24,2,0,25,24,1,5
+GEU0073,Science and Engineering,Academic,Lecturer,Permanent,Full-time,Female,06/03/1977,10/08/2014,,,40700,25,20,3,0,25,19,2,5,25,23,0,2
+GEU0074,Library and IT,Professional,Assistant,Permanent,Full-time,Female,12/04/1977,05/09/2014,,,28900,25,22,0,1,25,18,4,3,25,19,1,0
+GEU0075,Arts and Humanities,Academic,Senior Lecturer,Permanent,Full-time,Female,04/02/1965,11/09/2014,,,54500,25,20,2,0,25,18,0,0,25,22,2,0
+GEU0076,Science and Engineering,Academic,Lecturer,Fixed-term,Part-time,Male,12/04/1984,24/09/2014,,,38900,15,11,0,0,15,13,2,1,15,11,1,1
+GEU0077,Science and Engineering,Academic,Lecturer,Permanent,Full-time,Male,05/04/1975,24/09/2014,,,40000,25,18,0,0,25,22,3,2,25,19,4,0
+GEU0078,Health and Social Sciences,Academic,Lecturer,Fixed-term,Full-time,Male,21/12/1968,29/10/2014,,,43500,25,19,5,0,25,21,5,0,25,19,10,0
+GEU0079,Science and Engineering,Academic,Senior Lecturer,Permanent,Full-time,Female,20/06/1978,08/11/2014,,,53900,25,19,30,0,25,21,5,1,25,25,3,0
+GEU0080,Health and Social Sciences,Academic,Associate Professor,Permanent,Full-time,Female,11/12/1967,16/11/2014,,,70600,25,25,3,0,25,24,4,0,25,18,4,0
+GEU0081,Arts and Humanities,Academic,Associate Professor,Permanent,Full-time,Female,20/04/1981,17/02/2015,,,67900,25,19,0,0,25,19,10,5,25,18,15,0
+GEU0082,Arts and Humanities,Academic,Lecturer,Fixed-term,Full-time,Male,18/10/1982,02/03/2015,26/03/2024,End of contract,41100,25,24,4,0,6,5,0,0,,,,
+GEU0083,Business School,Academic,Senior Lecturer,Permanent,Full-time,Female,01/12/1980,05/03/2015,,,52500,25,24,5,0,25,19,4,0,25,25,2,0
+GEU0084,"HR, Finance and Administration",Professional,Assistant,Permanent,Full-time,Male,04/02/1986,07/03/2015,28/06/2024,Redundancy,27300,25,22,10,1,12,10,0,0,,,,
+GEU0085,"HR, Finance and Administration",Professional,Assistant,Fixed-term,Full-time,Not stated,17/08/1981,05/04/2015,,,26400,25,21,1,2,25,21,2,0,25,20,0,0
+GEU0086,Health and Social Sciences,Academic,Associate Professor,Permanent,Full-time,Female,22/10/1974,02/06/2015,,,72200,25,18,7,0,25,20,3,0,25,21,2,0
+GEU0087,"HR, Finance and Administration",Professional,Assistant,Fixed-term,Part-time,Female,03/06/1980,04/07/2015,,,25600,15,15,0,0,15,11,2,0,15,15,4,0
+GEU0088,Science and Engineering,Academic,Lecturer,Permanent,Full-time,Male,04/03/1970,23/07/2015,,,44200,25,22,0,5,25,24,4,0,25,21,1,2
+GEU0089,"HR, Finance and Administration",Professional,Assistant,Permanent,Full-time,Male,11/11/1972,29/08/2015,03/06/2024,Resignation,25100,25,23,2,0,10,10,1,0,,,,
+GEU0090,Library and IT,Professional,Assistant,Fixed-term,Full-time,Not stated,06/03/1975,16/09/2015,,,26600,25,22,2,1,25,22,3,0,25,18,10,0
+GEU0091,Science and Engineering,Academic,Lecturer,Permanent,Full-time,Female,17/09/1983,09/11/2015,,,41400,25,18,2,0,25,19,2,0,25,21,4,0
+GEU0092,Science and Engineering,Academic,Lecturer,Permanent,Full-time,Female,24/10/1969,08/12/2015,,,44900,25,22,2,3,25,18,1,0,25,18,0,0
+GEU0093,Science and Engineering,Academic,Associate Professor,Permanent,Full-time,Female,02/12/1980,07/01/2016,,,72000,25,18,0,5,25,21,0,0,25,19,5,0
+GEU0094,Business School,Academic,Lecturer,Permanent,Full-time,Male,18/01/1972,08/01/2016,,,44200,25,24,0,0,25,24,0,2,25,24,2,2
+GEU0095,Business School,Academic,Professor,Permanent,Full-time,Female,17/10/1959,22/03/2016,25/10/2024,Retirement,75800,25,22,0,3,21,21,2,2,,,,
+GEU0096,Business School,Academic,Senior Lecturer,Fixed-term,Part-time,Female,29/07/1975,13/04/2016,,,51200,15,13,10,3,15,15,10,1,15,15,0,0
+GEU0097,Science and Engineering,Academic,Lecturer,Permanent,Full-time,Female,10/04/1986,07/05/2016,,,43100,25,22,1,0,25,22,0,3,25,18,3,0
+GEU0098,Science and Engineering,Academic,Lecturer,Fixed-term,Full-time,Female,26/09/1987,31/05/2016,,,39600,25,22,2,0,25,21,0,0,25,22,2,0
+GEU0099,Arts and Humanities,Academic,Lecturer,Permanent,Full-time,Female,14/11/1972,08/06/2016,,,42300,25,18,1,0,25,23,0,0,25,22,2,0
+GEU0100,Student Services,Professional,Officer,Permanent,Full-time,Female,06/12/1976,11/06/2016,21/04/2024,Resignation,33300,25,20,3,0,8,6,0,0,,,,
+GEU0101,Library and IT,Professional,Assistant,Permanent,Full-time,Female,19/03/1975,06/10/2016,,,28000,25,18,10,2,25,23,5,0,25,23,3,0
+GEU0102,Health and Social Sciences,Academic,Lecturer,Permanent,Full-time,Male,14/02/1975,19/10/2016,,,43000,25,21,0,0,25,20,10,0,25,21,2,0
+GEU0103,"HR, Finance and Administration",Professional,Officer,Permanent,Full-time,Female,31/01/1993,08/11/2016,,,37800,25,20,4,0,25,22,0,0,25,19,1,1
+GEU0104,Science and Engineering,Academic,Senior Lecturer,Permanent,Full-time,Not stated,25/07/1980,23/11/2016,,,52300,25,23,2,0,25,21,15,0,25,23,4,0
+GEU0105,Health and Social Sciences,Academic,Lecturer,Permanent,Part-time,Female,08/12/1987,07/12/2016,14/06/2025,Resignation,45200,15,12,2,3,15,13,2,1,6,4,0,0
+GEU0106,Arts and Humanities,Academic,Lecturer,Permanent,Full-time,Male,11/01/1989,24/02/2017,,,42100,25,20,2,0,25,21,1,0,25,22,0,0
+GEU0107,Student Services,Professional,Assistant,Permanent,Full-time,Female,25/04/1975,28/07/2017,,,26500,25,18,5,0,25,18,1,0,25,23,4,2
+GEU0108,Library and IT,Professional,Assistant,Fixed-term,Full-time,Female,27/04/1975,22/08/2017,14/10/2024,End of contract,28100,25,19,4,0,19,15,1,0,,,,
+GEU0109,Student Services,Professional,Officer,Permanent,Part-time,Female,19/10/1974,07/09/2017,13/03/2023,Resignation,37400,2,2,0,0,,,,,,,,
+GEU0110,Library and IT,Professional,Assistant,Permanent,Full-time,Female,06/10/1988,09/09/2017,,,25600,25,23,4,1,25,21,5,1,25,19,0,0
+GEU0111,Science and Engineering,Academic,Senior Lecturer,Permanent,Full-time,Female,12/12/1966,03/10/2017,,,56200,25,22,3,0,25,22,1,0,25,25,3,0
+GEU0112,Business School,Academic,Associate Professor,Fixed-term,Full-time,Female,30/09/1980,11/12/2017,,,63800,25,24,0,0,25,18,3,0,25,19,2,0
+GEU0113,Student Services,Professional,Officer,Permanent,Full-time,Male,06/10/1988,11/02/2018,,,36500,25,21,1,0,25,18,1,0,25,22,1,0
+GEU0114,Business School,Academic,Senior Lecturer,Permanent,Full-time,Male,30/10/1968,06/03/2018,,,54700,25,21,15,0,25,22,5,3,25,20,3,3
+GEU0115,Business School,Academic,Associate Professor,Permanent,Part-time,Female,16/09/1970,01/05/2018,21/10/2024,Resignation,70400,15,13,5,0,12,10,0,0,,,,
+GEU0116,Health and Social Sciences,Academic,Associate Professor,Permanent,Full-time,Male,16/04/1967,22/05/2018,,,65900,25,21,3,3,25,24,5,0,25,20,5,2
+GEU0117,Library and IT,Professional,Officer,Permanent,Full-time,Male,03/07/1989,23/05/2018,,,35300,25,18,0,0,25,22,2,2,25,21,0,0
+GEU0118,Science and Engineering,Academic,Senior Lecturer,Permanent,Full-time,Male,21/03/1977,27/05/2018,,,49400,25,18,0,0,25,18,3,0,25,25,3,0
+GEU0119,Library and IT,Professional,Officer,Permanent,Full-time,Female,08/09/1993,28/09/2018,,,37400,25,20,7,0,25,18,1,0,25,22,0,0
+GEU0120,"HR, Finance and Administration",Professional,Officer,Fixed-term,Full-time,Male,21/10/1983,27/11/2018,,,32600,25,24,5,0,25,21,3,0,25,20,0,0
+GEU0121,Library and IT,Professional,Manager,Permanent,Full-time,Female,23/08/1981,10/03/2019,,,48200,25,24,0,5,25,23,2,3,25,18,3,0
+GEU0122,Arts and Humanities,Academic,Lecturer,Permanent,Part-time,Male,07/02/1974,27/03/2019,,,39200,15,15,2,0,15,13,4,5,15,12,2,0
+GEU0123,"HR, Finance and Administration",Professional,Officer,Permanent,Part-time,Male,23/08/1994,19/04/2019,,,35400,15,14,2,0,15,12,0,2,15,13,4,0
+GEU0124,"HR, Finance and Administration",Professional,Officer,Permanent,Full-time,Male,27/05/1977,01/05/2019,,,37300,25,24,4,1,25,20,4,0,25,22,2,0
+GEU0125,Arts and Humanities,Academic,Lecturer,Permanent,Part-time,Female,20/10/1977,05/06/2019,,,44500,15,12,5,2,15,12,4,0,15,11,2,0
+GEU0126,Science and Engineering,Academic,Lecturer,Permanent,Full-time,Female,15/01/1980,25/07/2019,10/04/2023,Dismissal,43100,6,5,0,0,,,,,,,,
+GEU0127,Arts and Humanities,Academic,Associate Professor,Permanent,Part-time,Female,16/07/1978,13/08/2019,06/04/2023,Resignation,66900,4,4,1,0,,,,,,,,
+GEU0128,Arts and Humanities,Academic,Senior Lecturer,Fixed-term,Full-time,Female,08/07/1969,20/08/2019,20/02/2023,End of contract,55500,4,4,1,0,,,,,,,,
+GEU0129,Science and Engineering,Academic,Professor,Permanent,Full-time,Male,30/11/1975,28/09/2019,,,83700,25,20,2,3,25,20,5,0,25,24,3,0
+GEU0130,Student Services,Professional,Officer,Permanent,Part-time,Male,07/05/1982,20/10/2019,08/10/2024,Resignation,33000,15,12,7,0,11,10,2,0,,,,
+GEU0131,Library and IT,Professional,Officer,Permanent,Full-time,Female,19/02/1977,06/11/2019,,,37700,25,21,1,0,25,20,5,0,25,23,3,0
+GEU0132,Business School,Academic,Associate Professor,Fixed-term,Full-time,Female,07/02/1972,03/12/2019,26/11/2024,End of contract,65500,25,20,4,0,23,19,1,0,,,,
+GEU0133,Student Services,Professional,Officer,Permanent,Full-time,Female,26/11/1990,21/12/2019,,,32700,25,20,2,0,25,24,1,5,25,23,0,0
+GEU0134,Business School,Academic,Senior Lecturer,Permanent,Full-time,Female,08/04/1985,03/02/2020,,,53600,25,19,1,2,25,23,0,0,25,18,0,1
+GEU0135,Health and Social Sciences,Academic,Senior Lecturer,Permanent,Full-time,Male,22/08/1977,13/02/2020,,,55700,25,25,10,0,25,18,3,0,25,22,1,0
+GEU0136,Student Services,Professional,Officer,Fixed-term,Part-time,Female,17/03/1987,04/04/2020,05/12/2025,End of contract,32400,15,12,0,5,15,15,4,0,14,12,4,0
+GEU0137,Science and Engineering,Academic,Senior Lecturer,Permanent,Full-time,Male,25/06/1977,26/05/2020,16/02/2025,Resignation,51300,25,19,15,0,25,18,4,0,4,4,0,0
+GEU0138,Health and Social Sciences,Academic,Lecturer,Fixed-term,Full-time,Female,16/11/1974,14/06/2020,27/03/2024,End of contract,45800,25,21,10,0,6,4,1,1,,,,
+GEU0139,Business School,Academic,Lecturer,Permanent,Full-time,Female,10/03/1979,05/07/2020,,,45800,25,19,1,0,25,21,2,2,25,21,3,1
+GEU0140,Science and Engineering,Academic,Senior Lecturer,Permanent,Part-time,Male,14/07/1985,17/07/2020,15/03/2025,Resignation,52200,15,12,4,1,15,12,1,1,4,3,0,0
+GEU0141,Business School,Academic,Senior Lecturer,Permanent,Part-time,Female,29/10/1985,25/08/2020,,,48800,15,14,3,0,15,11,2,0,15,12,0,5
+GEU0142,Science and Engineering,Academic,Senior Lecturer,Permanent,Full-time,Female,15/07/1990,25/09/2020,16/01/2023,Resignation,50600,2,2,0,0,,,,,,,,
+GEU0143,Arts and Humanities,Academic,Lecturer,Fixed-term,Part-time,Female,21/06/1980,10/11/2020,,,42900,15,11,1,0,15,13,0,0,15,14,2,0
+GEU0144,Library and IT,Professional,Assistant,Permanent,Full-time,Not stated,14/04/1985,23/12/2020,,,25100,25,23,0,0,25,22,3,0,25,22,2,0
+GEU0145,"HR, Finance and Administration",Professional,Director,Permanent,Full-time,Female,08/10/1980,27/01/2021,14/09/2023,Redundancy,77500,17,16,7,0,,,,,,,,
+GEU0146,Business School,Academic,Lecturer,Permanent,Full-time,Male,03/04/1976,07/02/2021,,,43100,25,24,3,0,25,20,15,0,25,25,1,3
+GEU0147,Science and Engineering,Academic,Lecturer,Permanent,Full-time,Female,03/06/1980,07/02/2021,,,40000,25,23,2,3,25,24,0,0,25,24,10,1
+GEU0148,Arts and Humanities,Academic,Associate Professor,Permanent,Full-time,Female,27/06/1978,02/04/2021,,,68000,25,19,0,5,25,24,0,0,25,20,15,1
+GEU0149,Student Services,Professional,Assistant,Fixed-term,Full-time,Female,08/03/1985,23/05/2021,17/07/2023,End of contract,29600,15,14,4,0,,,,,,,,
+GEU0150,Student Services,Professional,Assistant,Permanent,Full-time,Male,04/10/1987,28/05/2021,,,29200,25,21,5,1,25,25,0,5,25,19,3,0
+GEU0151,Business School,Academic,Lecturer,Permanent,Full-time,Female,15/10/1991,04/07/2021,,,41200,25,19,15,2,25,23,2,0,25,18,5,0
+GEU0152,Arts and Humanities,Academic,Senior Lecturer,Permanent,Full-time,Female,30/07/1981,13/07/2021,,,55700,25,21,3,1,25,18,3,2,25,19,10,0
+GEU0153,Arts and Humanities,Academic,Associate Professor,Permanent,Full-time,Male,26/05/1971,24/09/2021,,,70000,25,21,4,0,25,23,3,2,25,23,2,3
+GEU0154,Business School,Academic,Lecturer,Permanent,Full-time,Female,03/06/1979,26/09/2021,,,39100,25,18,3,0,25,24,2,0,25,24,5,3
+GEU0155,Arts and Humanities,Academic,Lecturer,Permanent,Full-time,Female,12/03/1995,22/10/2021,,,42500,25,19,0,0,25,19,15,0,25,23,0,1
+GEU0156,Arts and Humanities,Academic,Senior Lecturer,Permanent,Full-time,Female,15/03/1983,04/11/2021,,,51400,25,21,1,0,25,24,3,2,25,23,1,0
+GEU0157,Business School,Academic,Lecturer,Permanent,Full-time,Male,17/01/1991,19/01/2022,,,40600,25,21,2,0,25,21,0,0,25,20,0,0
+GEU0158,Health and Social Sciences,Academic,Lecturer,Permanent,Full-time,Female,08/09/1980,06/02/2022,,,43100,25,22,4,3,25,19,1,1,25,23,5,2
+GEU0159,Business School,Academic,Lecturer,Permanent,Full-time,Female,22/09/1983,15/02/2022,28/05/2025,Resignation,41700,25,20,0,0,25,20,0,0,10,9,0,0
+GEU0160,Arts and Humanities,Academic,Associate Professor,Fixed-term,Part-time,Male,23/03/1980,12/04/2022,,,68400,15,12,5,0,15,12,10,2,15,12,0,0
+GEU0161,Business School,Academic,Lecturer,Permanent,Full-time,Female,13/01/1982,29/04/2022,,,41300,25,24,4,0,25,24,4,2,25,21,4,0
+GEU0162,Business School,Academic,Lecturer,Permanent,Full-time,Male,07/07/1996,26/07/2022,,,43700,25,18,3,0,25,18,5,0,25,20,2,0
+GEU0163,Student Services,Professional,Assistant,Fixed-term,Full-time,Female,02/11/1986,08/08/2022,21/11/2025,End of contract,28300,25,19,3,0,25,23,7,0,23,18,2,0
+GEU0164,Science and Engineering,Academic,Professor,Permanent,Full-time,Male,08/11/1962,14/08/2022,28/01/2025,Retirement,85400,25,21,4,1,25,23,0,2,2,2,0,0
+GEU0165,Business School,Academic,Senior Lecturer,Permanent,Full-time,Male,10/03/1985,08/09/2022,,,48900,25,22,2,0,25,18,2,0,25,24,15,0
+GEU0166,Arts and Humanities,Academic,Senior Lecturer,Permanent,Part-time,Female,19/10/1982,18/02/2023,,,49500,12,10,0,0,15,11,0,3,15,12,0,1
+GEU0167,Business School,Academic,Lecturer,Fixed-term,Part-time,Male,08/01/1986,13/03/2023,,,45300,12,11,2,4,15,11,2,0,15,12,15,0
+GEU0168,Business School,Academic,Lecturer,Permanent,Full-time,Male,29/11/1993,16/04/2023,,,41800,17,15,2,0,25,21,4,2,25,24,1,0
+GEU0169,Business School,Academic,Lecturer,Permanent,Full-time,Female,12/04/1981,05/05/2023,,,42800,17,12,0,0,25,21,10,0,25,20,3,0
+GEU0170,Science and Engineering,Academic,Lecturer,Permanent,Full-time,Female,10/02/1977,11/05/2023,,,44600,17,12,0,0,25,21,0,0,25,18,7,0
+GEU0171,Library and IT,Professional,Officer,Permanent,Full-time,Male,25/10/1997,07/06/2023,,,38100,15,13,4,0,25,25,2,0,25,23,4,1
+GEU0172,Health and Social Sciences,Academic,Lecturer,Fixed-term,Full-time,Female,25/09/1982,15/07/2023,,,41800,12,12,1,0,25,20,2,1,25,22,3,0
+GEU0173,Student Services,Professional,Assistant,Permanent,Full-time,Male,22/04/1984,24/08/2023,,,26800,8,8,0,1,25,19,2,2,25,25,3,0
+GEU0174,Student Services,Professional,Officer,Permanent,Full-time,Female,20/05/1998,25/08/2023,,,37500,8,7,0,1,25,19,3,2,25,22,7,5
+GEU0175,Health and Social Sciences,Academic,Lecturer,Fixed-term,Full-time,Female,19/08/1990,03/09/2023,,,44500,8,8,1,0,25,20,1,3,25,18,1,5
+GEU0176,Student Services,Professional,Officer,Permanent,Part-time,Female,29/08/1989,15/09/2023,,,32700,5,5,0,0,15,14,2,5,15,14,3,0
+GEU0177,Business School,Academic,Professor,Permanent,Full-time,Female,23/04/1980,23/09/2023,19/01/2024,Resignation,80200,6,5,0,0,2,2,1,0,,,,
+GEU0178,Science and Engineering,Academic,Senior Lecturer,Permanent,Full-time,Male,06/07/1990,29/09/2023,,,50800,6,5,0,0,25,24,4,0,25,24,2,0
+GEU0179,Science and Engineering,Academic,Senior Lecturer,Permanent,Full-time,Male,09/07/1974,15/11/2023,,,50500,4,3,0,0,25,25,0,1,25,23,0,1
+GEU0180,Science and Engineering,Academic,Senior Lecturer,Permanent,Full-time,Male,29/06/1973,20/11/2023,27/10/2024,Resignation,54900,2,1,0,0,21,16,0,0,,,,
+GEU0181,"HR, Finance and Administration",Professional,Manager,Permanent,Full-time,Male,18/01/1977,24/11/2023,,,51100,2,2,1,0,25,23,3,1,25,18,0,5
+GEU0182,Health and Social Sciences,Academic,Lecturer,Permanent,Part-time,Female,09/02/1984,27/11/2023,,,43700,1,1,1,0,15,13,0,0,15,11,7,0
+GEU0183,Science and Engineering,Academic,Senior Lecturer,Permanent,Full-time,Male,11/08/1984,08/12/2023,,,54600,2,1,0,0,25,20,0,0,25,24,2,3
+GEU0184,Student Services,Professional,Director,Permanent,Full-time,Male,06/06/1978,25/01/2024,,,70700,,,,,23,23,2,3,25,24,7,0
+GEU0185,Health and Social Sciences,Academic,Lecturer,Permanent,Part-time,Female,09/09/1997,24/02/2024,,,41000,,,,,12,9,2,0,15,14,2,0
+GEU0186,Business School,Academic,Senior Lecturer,Permanent,Full-time,Male,14/01/1977,13/03/2024,,,50700,,,,,21,15,2,0,25,18,0,0
+GEU0187,Business School,Academic,Senior Lecturer,Permanent,Full-time,Female,22/08/1991,21/03/2024,20/12/2025,Redundancy,56200,,,,,19,15,2,1,25,22,3,0
+GEU0188,Science and Engineering,Academic,Senior Lecturer,Permanent,Part-time,Female,30/07/1989,30/03/2024,,,53700,,,,,11,9,0,0,15,12,1,0
+GEU0189,Business School,Academic,Professor,Permanent,Full-time,Female,13/03/1964,11/06/2024,,,77800,,,,,15,11,3,1,25,18,4,5
+GEU0190,Science and Engineering,Academic,Associate Professor,Fixed-term,Full-time,Male,02/09/1978,18/06/2024,21/09/2025,Resignation,69500,,,,,12,9,0,1,19,16,0,1
+GEU0191,Business School,Academic,Associate Professor,Permanent,Full-time,Male,27/05/1981,23/07/2024,,,66100,,,,,10,10,1,1,25,18,4,2
+GEU0192,Arts and Humanities,Academic,Lecturer,Permanent,Full-time,Female,08/01/1995,29/07/2024,,,42900,,,,,10,8,1,0,25,20,1,0
+GEU0193,Arts and Humanities,Academic,Senior Lecturer,Permanent,Full-time,Male,23/01/1983,16/08/2024,,,57300,,,,,8,7,1,0,25,23,1,0
+GEU0194,"HR, Finance and Administration",Professional,Manager,Permanent,Full-time,Male,20/07/1976,19/08/2024,,,47400,,,,,8,7,0,1,25,24,0,0
+GEU0195,Science and Engineering,Academic,Lecturer,Permanent,Full-time,Male,21/05/1978,26/08/2024,,,40600,,,,,8,6,0,0,25,20,4,0
+GEU0196,Student Services,Professional,Officer,Permanent,Full-time,Male,09/06/1987,10/09/2024,,,33500,,,,,8,7,0,0,25,24,5,5
+GEU0197,Science and Engineering,Academic,Senior Lecturer,Permanent,Full-time,Female,08/11/1986,12/09/2024,,,49400,,,,,8,6,1,1,25,18,0,0
+GEU0198,Business School,Academic,Lecturer,Fixed-term,Full-time,Female,10/04/1988,13/09/2024,23/06/2025,Resignation,45200,,,,,8,7,0,0,12,11,2,2
+GEU0199,Student Services,Professional,Director,Permanent,Full-time,Female,21/02/1975,18/10/2024,,,70800,,,,,4,3,0,0,25,24,2,1
+GEU0200,Science and Engineering,Academic,Senior Lecturer,Permanent,Full-time,Male,07/08/1981,19/11/2024,,,52500,,,,,2,2,0,0,25,23,2,0
+GEU0201,Arts and Humanities,Academic,Lecturer,Permanent,Full-time,Male,09/08/1998,23/11/2024,29/10/2025,Redundancy,43200,,,,,2,2,0,0,21,16,4,0
+GEU0202,Health and Social Sciences,Academic,Lecturer,Permanent,Full-time,Female,26/12/1991,25/11/2024,,,39600,,,,,2,2,0,0,25,23,2,2
+GEU0203,"HR, Finance and Administration",Professional,Officer,Permanent,Full-time,Male,14/10/1983,27/11/2024,09/05/2025,Dismissal,33500,,,,,2,1,0,0,8,8,1,0
+GEU0204,Business School,Academic,Lecturer,Permanent,Full-time,Female,10/01/1995,09/12/2024,,,43400,,,,,2,2,0,0,25,18,5,3
+GEU0205,"HR, Finance and Administration",Professional,Assistant,Permanent,Full-time,Male,14/12/1987,09/12/2024,,,29300,,,,,2,2,0,0,25,23,3,0
+GEU0206,Health and Social Sciences,Academic,Lecturer,Permanent,Part-time,Not stated,18/06/1990,13/12/2024,,,40600,,,,,1,1,0,0,15,11,2,0
+GEU0207,Student Services,Professional,Officer,Permanent,Full-time,Female,26/12/1988,22/01/2025,,,33700,,,,,,,,,23,18,0,0
+GEU0208,Arts and Humanities,Academic,Lecturer,Permanent,Full-time,Female,28/12/1986,25/01/2025,,,46200,,,,,,,,,23,19,4,1
+GEU0209,Health and Social Sciences,Academic,Lecturer,Fixed-term,Full-time,Male,24/08/1980,20/02/2025,,,40400,,,,,,,,,21,16,2,0
+GEU0210,Science and Engineering,Academic,Lecturer,Fixed-term,Full-time,Female,23/11/1980,26/02/2025,,,40500,,,,,,,,,21,15,2,2
+GEU0211,Health and Social Sciences,Academic,Lecturer,Permanent,Full-time,Male,30/05/1991,22/03/2025,,,42100,,,,,,,,,19,16,1,0
+GEU0212,Science and Engineering,Academic,Senior Lecturer,Permanent,Full-time,Female,20/12/1984,25/03/2025,,,51900,,,,,,,,,19,17,4,0
+GEU0213,Student Services,Professional,Director,Fixed-term,Full-time,Female,14/03/1984,29/03/2025,,,78700,,,,,,,,,19,15,0,0
+GEU0214,Business School,Academic,Lecturer,Permanent,Part-time,Male,27/02/1999,14/06/2025,,,42100,,,,,,,,,9,8,3,2
+GEU0215,Business School,Academic,Lecturer,Fixed-term,Full-time,Female,12/03/1983,15/06/2025,,,41900,,,,,,,,,15,14,1,1
+GEU0216,Business School,Academic,Professor,Permanent,Full-time,Female,19/03/1977,22/06/2025,,,78300,,,,,,,,,12,8,0,0
+GEU0217,Science and Engineering,Academic,Lecturer,Permanent,Part-time,Female,21/12/1986,24/06/2025,,,42700,,,,,,,,,8,8,0,0
+GEU0218,Arts and Humanities,Academic,Lecturer,Permanent,Full-time,Male,29/09/1990,17/08/2025,,,42800,,,,,,,,,8,6,0,0
+GEU0219,Student Services,Professional,Assistant,Permanent,Part-time,Female,25/08/1996,29/08/2025,,,28200,,,,,,,,,5,4,1,1
+GEU0220,Health and Social Sciences,Academic,Senior Lecturer,Permanent,Full-time,Male,21/04/1986,05/10/2025,,,49600,,,,,,,,,6,5,0,0
+GEU0221,Science and Engineering,Academic,Lecturer,Fixed-term,Part-time,Male,30/10/1998,12/10/2025,,,45800,,,,,,,,,4,3,0,0
+GEU0222,Library and IT,Professional,Officer,Permanent,Full-time,Male,04/01/1983,14/10/2025,,,36600,,,,,,,,,6,5,0,1
+GEU0223,Library and IT,Professional,Assistant,Permanent,Full-time,Female,07/04/1986,25/10/2025,,,28800,,,,,,,,,4,4,0,0
+GEU0224,Business School,Academic,Professor,Permanent,Part-time,Female,13/07/1969,30/10/2025,,,80000,,,,,,,,,2,1,0,0
+GEU0225,Business School,Academic,Lecturer,Permanent,Full-time,Male,08/12/1978,05/11/2025,,,39600,,,,,,,,,4,3,0,0
+GEU0226,Health and Social Sciences,Academic,Senior Lecturer,Permanent,Full-time,Female,18/09/1975,06/11/2025,,,53500,,,,,,,,,4,4,1,0
+GEU0227,Science and Engineering,Academic,Associate Professor,Permanent,Full-time,Female,03/06/1985,18/11/2025,,,66600,,,,,,,,,2,1,0,0
+GEU0228,"HR, Finance and Administration",Professional,Officer,Fixed-term,Full-time,Male,03/11/1984,02/12/2025,,,33000,,,,,,,,,2,2,0,0
