@@ -95,8 +95,8 @@ https://pepi-karelou.github.io/hr-analytics-dashboard/ (GitHub Pages, from `main
 so anything merged into `main` goes live. Pull requests #1 and #2 are merged.
 
 Compensation: `Compensation` sheet (snapshot at 31/12/2025, fourth pivot on `Pivot check`) and
-`compensation.html` with `compensation.js`, matching Excel. Committed on the `compensation`
-branch with a pull request; check whether the owner has merged it, then check the live page.
+`compensation.html` with `compensation.js`. Merged (pull request #3); all four live pages
+matched Excel on 8 December 2026. No feature is in progress: ask the owner what to do next.
 This Excel has no `MINIFS`/`MAXIFS` or dynamic arrays: use array formulas.
 
 Before each commit, check the workbook for private metadata: Excel adds the local folder path
