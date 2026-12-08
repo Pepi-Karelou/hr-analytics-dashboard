@@ -82,14 +82,19 @@ workbook.
 
 ## Where to continue
 
-Stopped on 7 December 2026. The three feature sheets share one style, and the README with
-screenshots is written. Both are committed and pushed to the `headcount` branch. Not yet merged
-into `main`.
+Decided on 8 December 2026: also build a web version of the dashboard, online with a link.
+Plain HTML, CSS and JavaScript, reading `data/employees.csv`; no libraries. One page per feature
+(`index.html` with `headcount.js`, `attrition.html` with `attrition.js`, `leave.html` with
+`leave.js`), sharing `common.js` and `style.css`. The owner wants explainers for every action and
+function: on the page and as comments in the code. View locally with
+`uv run python -m http.server 8000 --bind 127.0.0.1`.
 
-Next, ask the owner which to do. Suggested order:
+The three web pages are built, match Excel for 2023–2025, and the owner has confirmed they
+understand them. Next: merge the `website` branch into `main`, then turn on GitHub Pages (from
+`main`, root folder) and check https://pepi-karelou.github.io/hr-analytics-dashboard/.
 
-1. Pull request to merge `headcount` into `main` (explain what it is as you go).
-2. Optional: compensation, as a one-year snapshot (there is one salary per person, no history).
+Optional, before or after the website: compensation, as a one-year snapshot (there is one salary
+per person, no history).
 
 Before each commit, check the workbook for private metadata: Excel adds the local folder path
 (`absPath` in `xl/workbook.xml`) and the Windows user's name (`lastModifiedBy` in

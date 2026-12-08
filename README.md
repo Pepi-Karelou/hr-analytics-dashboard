@@ -7,6 +7,8 @@ Built with the help of Claude Code, as a way to learn how each part works.
 **All data is fictional.** It was made up for this project and describes no real person or
 organisation.
 
+**Web version:** https://pepi-karelou.github.io/hr-analytics-dashboard/
+
 ![Headcount sheet: total staff, staff by department, staff mix and year-end trend](images/headcount.png)
 
 ## What it shows
@@ -38,6 +40,19 @@ cells on the `Leave` sheet.
 - Pivot tables on the `Pivot check` sheet, to cross-check the formula results.
 - No Power Query.
 
+## Web version
+
+The same three views as web pages, written in plain HTML, CSS and JavaScript with no
+libraries. They calculate from `data/employees.csv` in the browser, so editing the workbook
+does not change them. Each section has an explainer, and the code is commented.
+
+To run it on your own computer, run this in the project folder and open
+http://127.0.0.1:8000:
+
+```
+uv run python -m http.server 8000 --bind 127.0.0.1
+```
+
 ## More screenshots
 
 ### Attrition
@@ -54,3 +69,6 @@ cells on the `Leave` sheet.
 - `data/employees.csv`: the made-up employee data
 - `generate_data.py`: creates the data (`uv run generate_data.py`)
 - `images/`: the screenshots above
+- `index.html`, `attrition.html`, `leave.html`: the web pages
+- `headcount.js`, `attrition.js`, `leave.js`, `common.js`: their calculations
+- `style.css`: their colours and layout

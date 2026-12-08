@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<!-- The attrition page. style.css controls how it looks; common.js and attrition.js
+     calculate the numbers and fill them in. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grey Eagle University: Attrition</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Grey Eagle University: Attrition</h1>
+    <p>All data is fictional. Attrition = leavers in the year / average headcount. Voluntary = resignations only.</p>
+    <nav>
+      <a href="index.html">Headcount</a>
+      <a href="attrition.html" aria-current="page">Attrition</a>
+      <a href="leave.html">Leave and absence</a>
+    </nav>
+  </header>
+
+  <main>
+    <p id="error" class="error" hidden></p>
+
+    <div class="selector">
+      <label for="year">Select year</label>
+      <select id="year"></select>
+    </div>
+    <details>
+      <summary>What does the year selector do?</summary>
+      <p>Choosing a year recalculates the headline figures, the department table and the
+        department bars. "Leavers by reason" and the trend do not change, because they always
+        show every year.</p>
+    </details>
+
+    <section class="cards">
+      <div class="card"><span>Attrition rate</span><strong id="rate"></strong></div>
+      <div class="card"><span>Voluntary rate</span><strong id="voluntary-rate"></strong></div>
+      <div class="card"><span>Leavers</span><strong id="leavers"></strong></div>
+      <div class="card"><span>Resignations</span><strong id="resignations"></strong></div>
+      <div class="card"><span>Average headcount</span><strong id="average"></strong></div>
+    </section>
+    <details>
+      <summary>How are these five figures worked out?</summary>
+      <ul>
+        <li><b>Average headcount:</b> (staff at start of year + staff at end of year) ÷ 2.</li>
+        <li><b>Leavers:</b> leaving date falls in the year, for any reason.</li>
+        <li><b>Resignations:</b> leavers whose reason is "Resignation".</li>
+        <li><b>Attrition rate:</b> leavers ÷ average headcount.</li>
+        <li><b>Voluntary rate:</b> resignations ÷ average headcount.</li>
+      </ul>
+      <p><b>Why HR cares:</b> replacing people costs time and money. The voluntary rate matters
+        most for retention, because it counts people who chose to leave.</p>
+    </details>
+
+    <section>
+      <h2>By department</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Department</th><th>Staff at start of year</th><th>Staff at end of year</th>
+            <th>Average headcount</th><th>Leavers</th><th>Resignations</th>
+            <th>Attrition rate</th><th>Voluntary rate</th></tr></thead>
+          <tbody id="departments"></tbody>
+          <tfoot id="university"></tfoot>
+        </table>
+      </div>
+      <p id="check" class="check"></p>
+
+      <p class="legend"><span class="key"></span> Attrition rate <span class="key teal"></span> Voluntary rate</p>
+      <div id="department-chart"></div>
+      <details>
+        <summary>How are the department figures worked out?</summary>
+        <p>The same calculations as the headline figures, using only that department's people.
+          The bars show the two rates; the highest rate gets the longest bar.</p>
+        <p><b>Take care:</b> in a small department, one leaver changes the rate a lot. Library
+          and IT has about 15 staff, so each leaver adds nearly 7 percentage points.</p>
+      </details>
+    </section>
+
+    <section>
+      <h2>Leavers by reason</h2>
+      <table>
+        <thead><tr><th>Leaving reason</th><th>2023</th><th>2024</th><th>2025</th><th>3 years</th></tr></thead>
+        <tbody id="reasons"></tbody>
+        <tfoot id="reasons-total"></tfoot>
+      </table>
+      <details>
+        <summary>How is this table worked out?</summary>
+        <p>Leavers are counted by the year of their leaving date and their recorded reason.</p>
+        <p><b>Why HR cares:</b> the reason shows what can be acted on. Resignations may point to
+          pay, workload or progression; retirements call for succession planning.</p>
+      </details>
+    </section>
+
+    <section>
+      <h2>Trend</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Year</th><th>Average headcount</th><th>Leavers</th><th>Resignations</th>
+            <th>Attrition rate</th><th>Voluntary rate</th></tr></thead>
+          <tbody id="trend-table"></tbody>
+        </table>
+      </div>
+      <p class="legend"><span class="key"></span> Attrition rate <span class="key teal"></span> Voluntary rate</p>
+      <div id="trend" class="trend"></div>
+      <details>
+        <summary>How is the trend worked out?</summary>
+        <p>The two rates are calculated for the whole university in each year.</p>
+        <p><b>Why HR cares:</b> one year's rate means little on its own; the direction over time
+          shows whether retention is getting better or worse.</p>
+      </details>
+    </section>
+  </main>
+
+  <script src="common.js"></script>
+  <script src="attrition.js"></script>
+</body>
+</html>
