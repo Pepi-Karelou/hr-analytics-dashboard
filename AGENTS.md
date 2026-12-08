@@ -90,12 +90,16 @@ function: on the page and as comments in the code. View locally with
 `uv run python -m http.server 8000 --bind 127.0.0.1`.
 
 The three web pages are built, match Excel for 2023–2025, and the owner has confirmed they
-understand them. Next: merge the `website` branch into `main`, then turn on GitHub Pages (from
-`main`, root folder) and check https://pepi-karelou.github.io/hr-analytics-dashboard/.
+understand them. Online since 8 December 2026 at
+https://pepi-karelou.github.io/hr-analytics-dashboard/ (GitHub Pages, from `main`, root folder),
+so anything merged into `main` goes live. Pull requests #1 and #2 are merged.
 
-Optional, before or after the website: compensation, as a one-year snapshot (there is one salary
-per person, no history).
+Compensation: `Compensation` sheet (snapshot at 31/12/2025, fourth pivot on `Pivot check`) and
+`compensation.html` with `compensation.js`, matching Excel. Committed on the `compensation`
+branch with a pull request; check whether the owner has merged it, then check the live page.
+This Excel has no `MINIFS`/`MAXIFS` or dynamic arrays: use array formulas.
 
 Before each commit, check the workbook for private metadata: Excel adds the local folder path
 (`absPath` in `xl/workbook.xml`) and the Windows user's name (`lastModifiedBy` in
-`docProps/core.xml`). Remove the path and set the name to "Pepi Karelou".
+`docProps/core.xml`, and `refreshedBy` in `xl/pivotCache/`). Remove the path and set the name to
+"Pepi Karelou".

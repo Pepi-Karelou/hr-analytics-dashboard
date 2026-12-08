@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<!-- The compensation page. style.css controls how it looks; common.js and compensation.js
+     calculate the numbers and fill them in. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grey Eagle University: Compensation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Grey Eagle University: Compensation</h1>
+    <p>All data is fictional. Staff employed on 31 December 2025. Salaries are full-time equivalent (FTE).</p>
+    <nav>
+      <a href="index.html">Headcount</a>
+      <a href="attrition.html">Attrition</a>
+      <a href="leave.html">Leave and absence</a>
+      <a href="compensation.html" aria-current="page">Compensation</a>
+    </nav>
+  </header>
+
+  <main>
+    <p id="error" class="error" hidden></p>
+
+    <section class="cards">
+      <div class="card"><span>Staff</span><strong id="staff"></strong></div>
+      <div class="card"><span>Average salary</span><strong id="average"></strong></div>
+      <div class="card"><span>Median salary</span><strong id="median"></strong></div>
+      <div class="card"><span>Annual salary cost</span><strong id="cost"></strong></div>
+      <div class="card"><span>Gender pay gap (median)</span><strong id="gap"></strong></div>
+    </section>
+    <details>
+      <summary>How are these five figures worked out?</summary>
+      <ul>
+        <li><b>Staff:</b> people employed on 31 December 2025.</li>
+        <li><b>Average salary:</b> all full-time equivalent salaries added up, divided by staff.</li>
+        <li><b>Median salary:</b> the middle salary; half are below it and half above.</li>
+        <li><b>Annual salary cost:</b> full-time salaries, plus 0.6 of each part-time one (3 days
+          out of 5). Salaries only, with no pension or other employer costs.</li>
+        <li><b>Gender pay gap:</b> (male median - female median) / male median.</li>
+      </ul>
+      <p><b>Why HR cares:</b> pay is usually a large part of costs, and it affects hiring,
+        retention and fairness.</p>
+      <p><b>Why no year selector:</b> the data has one salary per person and no pay history.</p>
+    </details>
+
+    <section>
+      <h2>By department</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Department</th><th>Staff</th><th>Average salary</th><th>Median salary</th>
+            <th>Lowest</th><th>Highest</th><th>Annual salary cost</th></tr></thead>
+          <tbody id="departments"></tbody>
+          <tfoot id="university"></tfoot>
+        </table>
+      </div>
+      <p id="check" class="check"></p>
+      <h3>Average salary by department</h3>
+      <div id="department-chart"></div>
+      <details>
+        <summary>How are the department figures worked out?</summary>
+        <p>The same calculations as the headline figures, using only that department's people.</p>
+        <p><b>Take care:</b> departments have different mixes of job levels, so a higher average
+          does not mean higher pay for the same job.</p>
+      </details>
+    </section>
+
+    <section>
+      <h2>By job level</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Job level</th><th>Staff</th><th>Average salary</th><th>Median salary</th>
+            <th>Lowest</th><th>Highest</th></tr></thead>
+          <tbody id="levels"></tbody>
+          <tfoot id="levels-total"></tfoot>
+        </table>
+      </div>
+      <h3>Average salary by job level</h3>
+      <div id="level-chart"></div>
+      <details>
+        <summary>How is this table worked out?</summary>
+        <p>Staff are grouped by job level. The first four levels are academic and the last four
+          professional.</p>
+        <p><b>Why HR cares:</b> the lowest and highest salary show the pay range actually in use
+          at each level.</p>
+      </details>
+    </section>
+
+    <section>
+      <h2>Pay by gender</h2>
+      <table>
+        <thead><tr><th>Gender</th><th>Staff</th><th>Average salary</th><th>Median salary</th></tr></thead>
+        <tbody id="genders"></tbody>
+        <tfoot id="gender-total"></tfoot>
+      </table>
+      <details>
+        <summary>What does the gender pay gap mean?</summary>
+        <p>(male pay - female pay) / male pay, using the average or the median. Above 0% means
+          men's pay is higher.</p>
+        <p><b>Take care:</b> this compares all men with all women, not people doing the same job.
+          A fair-pay review would compare people at the same job level.</p>
+      </details>
+    </section>
+  </main>
+
+  <script src="common.js"></script>
+  <script src="compensation.js"></script>
+</body>
+</html>

@@ -29,6 +29,7 @@ main {
 }
 
 h2 { color: var(--navy); margin-top: 32px; }
+h3 { color: var(--navy); font-size: 1rem; }
 
 .selector label { color: var(--navy); font-weight: bold; }
 .selector select { font: inherit; background: #FFF2CC; padding: 4px 16px; margin: 0 8px; }

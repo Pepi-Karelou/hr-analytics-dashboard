@@ -1,7 +1,7 @@
 # HR analytics dashboard
 
 An HR dashboard in Excel for the fictional Grey Eagle University, covering headcount,
-attrition, and leave and absence for 2023–2025. It is a learning and portfolio project.
+attrition, leave and absence for 2023–2025, and compensation at the end of 2025. It is a learning and portfolio project.
 Built with the help of Claude Code, as a way to learn how each part works.
 
 **All data is fictional.** It was made up for this project and describes no real person or
@@ -13,13 +13,15 @@ organisation.
 
 ## What it shows
 
-Each sheet has its own year selector.
+The first three sheets each have their own year selector.
 
 - **Headcount:** totals for the selected year, by department and staff mix, with a year-end
   trend.
 - **Attrition:** total and voluntary rates, by department, leavers by reason and a yearly trend.
 - **Leave and absence:** absence and sickness absence rates, sick days per person and holiday
   used, by department and year.
+- **Compensation:** average and median salary, salary cost and gender pay gap at
+  31 December 2025, by department and job level.
 
 ## How the rates are calculated
 
@@ -42,7 +44,7 @@ cells on the `Leave` sheet.
 
 ## Web version
 
-The same three views as web pages, written in plain HTML, CSS and JavaScript with no
+The same four views as web pages, written in plain HTML, CSS and JavaScript with no
 libraries. They calculate from `data/employees.csv` in the browser, so editing the workbook
 does not change them. Each section has an explainer, and the code is commented.
 
@@ -63,12 +65,16 @@ uv run python -m http.server 8000 --bind 127.0.0.1
 
 ![Leave and absence sheet: rates by department, yearly trend and assumptions](images/leave.png)
 
+### Compensation
+
+![Compensation sheet: salaries by department, job level and gender](images/compensation.png)
+
 ## Files
 
 - `hr-dashboard.xlsx`: the workbook
 - `data/employees.csv`: the made-up employee data
 - `generate_data.py`: creates the data (`uv run generate_data.py`)
 - `images/`: the screenshots above
-- `index.html`, `attrition.html`, `leave.html`: the web pages
-- `headcount.js`, `attrition.js`, `leave.js`, `common.js`: their calculations
+- `index.html`, `attrition.html`, `leave.html`, `compensation.html`: the web pages
+- `headcount.js`, `attrition.js`, `leave.js`, `compensation.js`, `common.js`: their calculations
 - `style.css`: their colours and layout
