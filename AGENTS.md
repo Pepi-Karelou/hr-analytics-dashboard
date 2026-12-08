@@ -90,8 +90,10 @@ function: on the page and as comments in the code. View locally with
 `uv run python -m http.server 8000 --bind 127.0.0.1`.
 
 The three web pages are built, match Excel for 2023–2025, and the owner has confirmed they
-understand them. Next: merge the `website` branch into `main`, then turn on GitHub Pages (from
-`main`, root folder) and check https://pepi-karelou.github.io/hr-analytics-dashboard/.
+understand them. Online since 8 December 2026 at
+https://pepi-karelou.github.io/hr-analytics-dashboard/ (GitHub Pages, from `main`, root folder),
+so anything merged into `main` goes live. Pull requests #1 and #2 are merged. Next: ask the
+owner what to do.
 
 Optional, before or after the website: compensation, as a one-year snapshot (there is one salary
 per person, no history).
