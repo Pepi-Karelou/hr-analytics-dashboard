@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<!-- The leave and absence page. style.css controls how it looks; common.js and leave.js
+     calculate the numbers and fill them in. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grey Eagle University: Leave and absence</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Grey Eagle University: Leave and absence</h1>
+    <p>All data is fictional. Absence = sick days + other leave. Holiday is not counted as absence.</p>
+    <nav>
+      <a href="index.html">Headcount</a>
+      <a href="attrition.html">Attrition</a>
+      <a href="leave.html" aria-current="page">Leave and absence</a>
+    </nav>
+  </header>
+
+  <main>
+    <p id="error" class="error" hidden></p>
+
+    <div class="selector">
+      <label for="year">Select year</label>
+      <select id="year"></select>
+    </div>
+    <details>
+      <summary>What does the year selector do?</summary>
+      <p>Choosing a year recalculates the headline figures, the department table and the
+        department bars. The trend and the assumptions do not change.</p>
+    </details>
+
+    <section class="cards">
+      <div class="card"><span>Absence rate</span><strong id="absence-rate"></strong></div>
+      <div class="card"><span>Sickness absence rate</span><strong id="sickness-rate"></strong></div>
+      <div class="card"><span>Sick days per person</span><strong id="sick-per-person"></strong></div>
+      <div class="card"><span>Holiday used</span><strong id="holiday-used"></strong></div>
+    </section>
+    <details>
+      <summary>How are these four figures worked out?</summary>
+      <ul>
+        <li><b>Absence rate:</b> (sick days + other leave) ÷ days available to work.</li>
+        <li><b>Sickness absence rate:</b> sick days ÷ days available to work.</li>
+        <li><b>Sick days per person:</b> sick days ÷ everyone employed at any point in the year.</li>
+        <li><b>Holiday used:</b> holiday days taken ÷ holiday days allowed.</li>
+      </ul>
+      <p><b>Why HR cares:</b> absence affects workload and cost, and a rise can point to stress
+        or wellbeing problems. Unused holiday can be a warning sign too.</p>
+    </details>
+
+    <section>
+      <h2>By department</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Department</th><th>People employed in year</th><th>Days available</th>
+            <th>Sick days</th><th>Other leave</th><th>Absence rate</th><th>Sickness absence rate</th>
+            <th>Sick days per person</th><th>Holiday allowed</th><th>Holiday used</th></tr></thead>
+          <tbody id="departments"></tbody>
+          <tfoot id="university"></tfoot>
+        </table>
+      </div>
+      <p id="check" class="check"></p>
+
+      <p class="legend"><span class="key"></span> Absence rate <span class="key teal"></span> Sickness absence rate</p>
+      <div id="department-chart"></div>
+      <details>
+        <summary>How are the department figures worked out?</summary>
+        <p>The same calculations as the headline figures, using only that department's people.
+          "People employed in year" includes joiners and leavers, so it is higher than the
+          headcount on 31 December.</p>
+      </details>
+    </section>
+
+    <section>
+      <h2>Trend</h2>
+      <table>
+        <thead><tr><th>Year</th><th>Absence rate</th><th>Sickness absence rate</th>
+          <th>Sick days per person</th><th>Holiday used</th></tr></thead>
+        <tbody id="trend-table"></tbody>
+      </table>
+      <p class="legend"><span class="key"></span> Absence rate <span class="key teal"></span> Sickness absence rate</p>
+      <div id="trend" class="trend"></div>
+      <details>
+        <summary>How is the trend worked out?</summary>
+        <p>The same figures for the whole university in each year.</p>
+        <p><b>Why HR cares:</b> the direction over time shows whether absence is getting better
+          or worse.</p>
+      </details>
+    </section>
+
+    <section>
+      <h2>Assumptions (days per year)</h2>
+      <table>
+        <thead><tr><th></th><th>Full-time</th><th>Part-time</th></tr></thead>
+        <tbody id="assumptions"></tbody>
+        <tfoot id="days-available"></tfoot>
+      </table>
+      <details>
+        <summary>What are the assumptions used for?</summary>
+        <p>They give "days available to work": weekdays minus public holidays and holiday
+          allowance. Someone employed for only part of the year gets a share of it, by the number
+          of months in which they were employed on the 15th. Part-time assumes three days a
+          week.</p>
+      </details>
+    </section>
+  </main>
+
+  <script src="common.js"></script>
+  <script src="leave.js"></script>
+</body>
+</html>

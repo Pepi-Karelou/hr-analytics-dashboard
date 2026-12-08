@@ -1,0 +1,99 @@
+/* CSS controls colours, spacing and layout. Change a value, save, then refresh the browser. */
+
+/* The project colours, named once and reused below */
+:root {
+  --navy: #1F3864;
+  --teal: #17A398;
+  --pale: #E8F4F3;
+}
+
+body {
+  margin: 0;
+  font-family: Calibri, "Segoe UI", Arial, sans-serif;
+  color: #222;
+}
+
+/* The navy title band */
+header {
+  background: var(--navy);
+  color: white;
+  padding: 16px 24px;
+}
+header h1 { margin: 0 0 4px; }
+header p { margin: 0; }
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h2 { color: var(--navy); margin-top: 32px; }
+
+.selector label { color: var(--navy); font-weight: bold; }
+.selector select { font: inherit; background: #FFF2CC; padding: 4px 16px; margin: 0 8px; }
+
+/* The row of headline figures; it wraps onto more lines on a narrow screen */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+  background: var(--pale);
+  border-top: 2px solid var(--teal);
+  padding: 16px;
+}
+.card { flex: 1; min-width: 110px; text-align: center; }
+.card span { display: block; color: #555; }
+.card strong { display: block; font-size: 2rem; color: var(--navy); }
+
+table { width: 100%; border-collapse: collapse; }
+th { background: var(--navy); color: white; }
+th, td { padding: 4px 8px; text-align: right; border-bottom: 1px solid #ddd; }
+th:first-child, td:first-child { text-align: left; }
+.bar-column { width: 40%; }
+td.bar-column { text-align: left; }
+
+/* A horizontal bar: the page script sets its width */
+.bar { height: 14px; background: var(--navy); }
+
+/* The year-end column chart: the page script sets each column's height */
+.trend {
+  display: flex;
+  align-items: flex-end;
+  gap: 32px;
+  height: 220px;
+  padding: 0 16px;
+}
+.trend-year { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; text-align: center; }
+.trend-column { background: var(--navy); }
+
+/* The "How is this worked out?" explainers */
+details { margin-top: 8px; }
+summary { cursor: pointer; color: #0F6E66; }
+details p, details ul { background: var(--pale); margin: 8px 0; padding: 8px 12px; }
+details ul { padding-left: 32px; }
+
+.check { font-style: italic; color: #555; font-size: 0.9rem; }
+.error { background: #FDE2E2; padding: 12px; }
+
+/* Links between the pages; the current page is underlined in teal */
+nav { margin-top: 12px; }
+nav a { color: white; margin-right: 16px; text-decoration: none; }
+nav a[aria-current="page"] { border-bottom: 3px solid var(--teal); font-weight: bold; }
+
+/* Lets a wide table scroll sideways on a narrow screen */
+.scroll { overflow-x: auto; }
+tfoot td { background: var(--pale); color: var(--navy); font-weight: bold; }
+
+/* Teal is the second colour in charts that compare two things */
+.bar.teal, .trend-column.teal, .key.teal { background: var(--teal); }
+.key { display: inline-block; width: 12px; height: 12px; background: var(--navy); margin: 0 4px 0 12px; }
+
+/* The department chart: name on the left, two bars on the right */
+.chart-row { display: grid; grid-template-columns: 220px 1fr; align-items: center; margin-bottom: 10px; }
+.rate-bar { display: flex; align-items: center; gap: 6px; }
+
+/* Two columns side by side for each year */
+.pair { display: flex; justify-content: center; align-items: flex-end; }
+.pair-item { width: 60px; }

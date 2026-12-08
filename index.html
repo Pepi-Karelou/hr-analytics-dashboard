@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<!-- HTML is the content of the page: headings, boxes and tables.
+     style.css controls how it looks. common.js and headcount.js calculate the numbers and
+     fill them in. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grey Eagle University: Headcount</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Grey Eagle University: Headcount</h1>
+    <p>All data is fictional. Figures are staff employed on 31 December of the selected year.</p>
+    <nav>
+      <a href="index.html" aria-current="page">Headcount</a>
+      <a href="attrition.html">Attrition</a>
+      <a href="leave.html">Leave and absence</a>
+    </nav>
+  </header>
+
+  <main>
+    <p id="error" class="error" hidden></p>
+
+    <div class="selector">
+      <label for="year">Select year</label>
+      <!-- The options are added by common.js -->
+      <select id="year"></select>
+      <span id="as-at"></span>
+    </div>
+    <details>
+      <summary>What does the year selector do?</summary>
+      <p>Choosing a year recalculates the headline figures, the department table, the staff mix
+        and the department bars as at 31 December of that year. The year-end trend does not
+        change, because it always shows every year.</p>
+    </details>
+
+    <section class="cards">
+      <div class="card"><span>Total staff</span><strong id="total"></strong></div>
+      <div class="card"><span>Yearly change</span><strong id="change"></strong></div>
+      <div class="card"><span>% change</span><strong id="percent-change"></strong></div>
+      <div class="card"><span>Joined in year</span><strong id="joined"></strong></div>
+      <div class="card"><span>Left in year</span><strong id="left"></strong></div>
+    </section>
+    <details>
+      <summary>How are these five figures worked out?</summary>
+      <ul>
+        <li><b>Total staff:</b> people hired on or before 31 December who had not left by then.</li>
+        <li><b>Yearly change:</b> total staff this year end minus total staff the year before.</li>
+        <li><b>% change:</b> yearly change divided by last year's total.</li>
+        <li><b>Joined in year:</b> hire date falls between 1 January and 31 December.</li>
+        <li><b>Left in year:</b> leaving date falls between 1 January and 31 December.</li>
+      </ul>
+      <p><b>Why HR cares:</b> headcount is the starting point for budgets, workforce planning
+        and rates such as attrition.</p>
+    </details>
+
+    <section>
+      <h2>Staff by department</h2>
+      <table>
+        <thead><tr><th>Department</th><th>Staff</th><th>% of total</th><th class="bar-column"></th></tr></thead>
+        <tbody id="departments"></tbody>
+      </table>
+      <p id="check" class="check"></p>
+      <details>
+        <summary>How is this table worked out?</summary>
+        <p>The staff employed on the date are counted separately for each department.
+          "% of total" is the department's count divided by total staff. The bars show the same
+          counts, with the largest department filling the full width. The line under the table
+          checks that the departments add up to total staff.</p>
+        <p><b>Why HR cares:</b> it shows where people are, and so where staffing costs and
+          workload sit.</p>
+      </details>
+    </section>
+
+    <section>
+      <h2>Staff mix</h2>
+      <table>
+        <thead><tr><th>Group</th><th>Staff</th><th>% of total</th><th class="bar-column"></th></tr></thead>
+        <tbody id="mix"></tbody>
+      </table>
+      <details>
+        <summary>How is the staff mix worked out?</summary>
+        <p>The same staff are split three ways: by staff type, contract type and working pattern.
+          Each pair adds up to total staff.</p>
+        <p><b>Why HR cares:</b> for example, a rising share of fixed-term contracts can affect
+          retention and planning.</p>
+      </details>
+    </section>
+
+    <section>
+      <h2>Staff at each year end</h2>
+      <div id="trend" class="trend"></div>
+      <details>
+        <summary>How is the trend worked out?</summary>
+        <p>Total staff is counted on 31 December of each year. 2022 is included so that 2023 has
+          a year to be compared with.</p>
+        <p><b>Why HR cares:</b> it shows whether the organisation is growing or shrinking.</p>
+      </details>
+    </section>
+  </main>
+
+  <script src="common.js"></script>
+  <script src="headcount.js"></script>
+</body>
+</html>
